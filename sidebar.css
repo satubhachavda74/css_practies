@@ -1,0 +1,108 @@
+
+/* Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: #222;
+    padding: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+/* Logo */
+.logo {
+    color: white;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 23px;
+}
+
+/* Menu */
+.menu {
+    list-style: none;
+}
+
+.menu li {
+    margin-bottom: 15px;
+}
+
+/* Menu Links */
+.menu a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+/* Hover Effect */
+.menu a:hover {
+    background-color: #007bff;
+    padding-left: 20px;
+}
+
+/* Logout */
+.logout {
+    position: absolute;
+    bottom: 30px;
+    width: 85%;
+}
+
+.logout a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 13px;
+    border-radius: 5px;
+}
+
+.logout a:hover {
+    background-color: red;
+}
+
+/* Main Content */
+.main-content {
+    margin-left: 250px;
+    padding: 40px;
+}
+
+.main-content h1 {
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.main-content p {
+    color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .sidebar {
+        width: 180px;
+    }
+
+    .main-content {
+        margin-left: 180px;
+        padding: 20px;
+    }
+
+    .logo {
+        font-size: 18px;
+    }
+}
